@@ -1,6 +1,7 @@
 ---
 slug: pt-br/real-world-development/vscode
 title: "VS Code"
+description: "Use o modo de agente do Copilot Chat no Visual Studio Code e no GitHub Codespaces, conecte ferramentas externas por MCP e trabalhe com agentes personalizados."
 authors:
   - geektrainer
 lastUpdated: 2026-06-30
